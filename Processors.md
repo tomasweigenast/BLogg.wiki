@@ -1,0 +1,1 @@
+## To create a custom processor, use the **ILogProcessor** interface
